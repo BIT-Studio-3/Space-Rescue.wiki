@@ -1,0 +1,1 @@
+17/03/2023 - Overall, the first sprint went well. Everyone was able to complete their task for that sprint within the dedicated time, leaving room for the second half of the sprint to be focused on merging and creating a functional first iteration of the product. 
