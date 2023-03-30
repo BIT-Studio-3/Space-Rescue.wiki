@@ -1,0 +1,3 @@
+Overall the sprint went well and most of the objectives were completed. 
+In the future we want to set a deadline for merging into staging so we don't have too much to do on the last Friday. We will set this dead line to the final Thursday of the sprint so we can have time to thoroughly go through staging and get everything setup for the merge into main. 
+The minigame did not get completed and will be added to the backlog for sprint 3.
