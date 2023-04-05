@@ -1,0 +1,5 @@
+17/03/2023 - Overall, for the very first sprint, it went well. Everyone was able to complete their task for that sprint within the dedicated time, leaving room for the second half of the sprint to be focused on merging and creating a functional first iteration of the product.
+
+Everything went well for the group. There were no problems encountered throughout the sprint and everyone could reach their definition of done within the timeframe.
+
+Everyone decided on their issues based on an estimate of it was achievable within the timeframe and their skills-- these were mostly core functions that were simple as to test this estimation for the first sprint. Now that the team understands how the sprint is managed and how they can approach different issues with their skillset, the next sprint can be more efficient and the team can challenge themselves.
