@@ -1,0 +1,1 @@
+Initial coding finishing by Sunday went well. We didn't quite get everything merged into staging by Thursday and it led to merging issues on Friday that we didn't have enough time to deal with. We will aim to have merging into staging done by Wednesday this sprint.
