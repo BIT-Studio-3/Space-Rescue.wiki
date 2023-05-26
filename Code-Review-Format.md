@@ -16,7 +16,8 @@ Things to mention and check for in a code review.
 
 #### Functionality
 - Does the feature function as it is meant to?
-- Suggestions to improve the functionality.
+- Suggestions to improve the functionality. 
+- Does the feature work properly in a build of the game and not just the editor? 
 	
 
 #### Code Elegance
