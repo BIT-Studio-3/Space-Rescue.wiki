@@ -1,1 +1,1 @@
-Retrospective
+Overall the Sprint was mostly successful. Most of the features were completed by Sunday of the first week 
