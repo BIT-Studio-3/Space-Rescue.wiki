@@ -29,6 +29,8 @@ We also took some bugs, improvements, and early research projects on.
 - Increasing boost speed
 - Changing Keybindings
 
+## Velocity
+
 **SPRINT VELOCITY:** 16
 
 **PREVIOUS SPRINT VELOCITY:** 12
