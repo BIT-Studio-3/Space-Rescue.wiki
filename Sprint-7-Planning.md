@@ -1,5 +1,3 @@
-# Sprint 7 Planning
-
 ## Discussion
 We started the sprint planning by reviewing the notes from our meeting with the product owner, Adon, and deciding what were the most pressing issues to complete. We ended up deciding on:
 
