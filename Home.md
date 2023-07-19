@@ -3,8 +3,9 @@
 ## Product Info
 
 * [Initial Product Guidelines](https://github.com/BIT-Studio-3/tide-weather-23-1-game-team/wiki/Initial-Product-Guideline)
+* [Unit Testing Information](https://github.com/BIT-Studio-3/Space-Rescue/wiki/Unit-Testing-%E2%80%90-Unity-Framework)
 
-## Sprint Retrospectives
+## Sprint Information
 
 ### Semester 1
 * [Sprint 1](https://github.com/BIT-Studio-3/tide-weather-23-1-game-team/wiki/Sprint-1-Retrospective)
@@ -15,6 +16,11 @@
 * [Sprint 6](https://github.com/BIT-Studio-3/tide-weather-23-1-game-team/wiki/Sprint-6-Retrospective)
 
 ### Semester 2
+
+#### Sprint 7
+
+* [Planning](https://github.com/BIT-Studio-3/Space-Rescue/wiki/Sprint-7-Planning)
+* Retrospective (TBD)
 
 ## Templates and Guidelines
 
