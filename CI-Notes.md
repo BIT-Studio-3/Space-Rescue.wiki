@@ -30,7 +30,25 @@ If the if statement returns false the workflow will return an error message and 
 - Download Artifact: Downloads the build artifact that was uploaded earlier
 - Now the only things inside the runner is the required files for building the game 
 
-- The ZIP action will add everything to a zip archive
-- 
+- The ZIP action will add everything to a zip archive called build.zip
+- There's a check to ensure the zip was created successfully and then it is moved to the release folder 
+- A body.md file is created and the body of the PR is stored in the file 
+- Bump version and push tag: Takes the latest release tag and increased it by the specified bump which can be part of a commit or a set default
+    - Default_bump: To keep consistency I've set this to Minor which means each it will follow what we've done earlier 1.4 - 1.5 etc. Usually it would take information in the commit but it should work for now.
+- Create release: Creates a new release using the created tag from the previous step, the bodyFile is set to body.md to have the changelog placed in the body of the PR.
+- Upload to release
+    - Uploads a file to the created release by using the link that was created
+    - the file is the build.zip that was created and it is uploaded with the name build-tag.zip "build-v1.5.0.zip"
+
+
+### Secrets
+Secrets are hidden values that are stored in the repo. To work this workflow needs the following. (Secrets cannot be viewed once they have been set, you can change them but the value is completely ()
+- UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }} 
+    - A License file from unity. I have created one that should still work for this repo
+- UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
+- UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
+    - the email and password of the unity account used to make a build of the unity game - I will keep using my info incase the license requires my account
+
+- Github token: This is a special key that the workflow can use to be able to modify content in the repo, there is a default token that already exists or a new one can be created that is valid for a certain amount of time that can be added to the repo secrets file. I will add info on how to create these if we require more at some point. Some actions use the github one and others allow you to specify one
 
 
