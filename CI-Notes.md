@@ -42,7 +42,10 @@ If the if statement returns false the workflow will return an error message and 
 
 
 ### Secrets
-Secrets are hidden values that are stored in the repo. To work this workflow needs the following. (Secrets cannot be viewed once they have been set, you can change them but the value is completely ()
+Secrets are hidden values that are stored in the repo. 
+![image](https://github.com/BIT-Studio-3/Space-Rescue/assets/104808214/e02875e8-5c86-411d-8498-03c770502d42)
+- Repo Settings > Secrets and variables > Actions
+- To work this workflow needs the following. (Secrets cannot be viewed once they have been set, you can change them but the value is completely ()
 - UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }} 
     - A License file from unity. I have created one that should still work for this repo
 - UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
@@ -50,5 +53,7 @@ Secrets are hidden values that are stored in the repo. To work this workflow nee
     - the email and password of the unity account used to make a build of the unity game - I will keep using my info incase the license requires my account
 
 - Github token: This is a special key that the workflow can use to be able to modify content in the repo, there is a default token that already exists or a new one can be created that is valid for a certain amount of time that can be added to the repo secrets file. I will add info on how to create these if we require more at some point. Some actions use the github one and others allow you to specify one
+![image](https://github.com/BIT-Studio-3/Space-Rescue/assets/104808214/dc014eef-e908-4abb-bb92-43fc448de32f)
+The GitHub token can be given write and read permissions to allow most actions to work properly
 
 
