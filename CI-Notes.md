@@ -49,7 +49,7 @@ If the if statement returns false the workflow will return an error message and 
 Secrets are hidden values that are stored in the repo. 
 ![image](https://github.com/BIT-Studio-3/Space-Rescue/assets/104808214/e02875e8-5c86-411d-8498-03c770502d42)
 - Repo Settings > Secrets and variables > Actions
-- To work this workflow needs the following. (Secrets cannot be viewed once they have been set, you can change them but the value is completely ()
+- To work this workflow needs the following. (Secrets cannot be viewed once they have been set, you can change them but the value is completely encrypted.
 - UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }} 
     - A License file from unity. I have created one that should still work for this repo
 - UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
