@@ -61,3 +61,12 @@ Secrets are hidden values that are stored in the repo.
 The GitHub token can be given write and read permissions to allow most actions to work properly
 
 
+## Instructions
+
+1) Create a pull request from staging to main 
+2) Add the changelog to the body of the Pull Request.
+4) After approval merge the Pull Request. 
+5) Under Actions a new workflow should have started you can select it to see how long it has been operating and current info
+6) Once the job is finished, Check the Releases, a new release should have been created with your provided body and a build of the game.  
+- **NOTE: The Build Job may take roughly 4.5 minutes You don't need the tab open for this to continue**
+
