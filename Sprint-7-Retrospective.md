@@ -1,0 +1,3 @@
+Generally agreed that the sprint went well. We should look into having a day a week where we get together and do an hour+ of coding together. This should ensure we can cooperate on branches, and everything gets done on pace. Need to talk more and keep everyone in the loop. More collaboration is essential.
+
+We also need to get branches and reviewing done sooner. Other than the one branch that didn't make it into the release it was generally better than last semester but we still had a good bit of work to do on the final day. The final day of sprint should be exclusively for testing and fine tuning as a group.
