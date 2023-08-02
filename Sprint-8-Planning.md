@@ -12,6 +12,7 @@ We also added some bugs to be completed by whoever has time. We will communicate
 
 #### Chase
 - HUD Redesign (continuing with the player info panel)
+- Code validation (start work)
 
 #### Erika
 - End game and Pause screen
