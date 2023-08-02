@@ -1,6 +1,6 @@
 KEYBINDINGS: 
 
-- [ ] Mouse click should do something.
+- [x] Mouse click should do something.
 - [ ] Change interact from R. Maybe to mouse click or space?
 - [ ] Space shouldn't be escape. Too easy to hit accidentally. Could also rework the escape system and not have a button to leave.
 
