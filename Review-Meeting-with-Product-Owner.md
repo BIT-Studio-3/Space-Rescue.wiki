@@ -1,12 +1,12 @@
 KEYBINDINGS: 
 
 - [x] Mouse click should do something.
-- [ ] Change interact from R. Maybe to mouse click or space?
-- [ ] Space shouldn't be escape. Too easy to hit accidentally. Could also rework the escape system and not have a button to leave.
+- [x] Change interact from R. Maybe to mouse click or space?
+- [x] Space shouldn't be escape. Too easy to hit accidentally. Could also rework the escape system and not have a button to leave.
 
 GAMEPLAY:
 
-- [ ] Boosters should be faster
+- [x] Boosters should be faster
 - [ ] There should be time pressure while in the planet. Either from seeing the black hole expanding towards the planet or through whatever the on planet activity is
 - [ ] Need to change the whole planet experience. Possibly ditch the minigame.
 - [ ] It should feel more arcade-y.
@@ -15,12 +15,12 @@ GAMEPLAY:
 
 DISPLAY:
 
-- [ ] Add a HUD with info. Have displays for the planets when you look at them with stuff like:
-- [ ] Distance away
-- [ ] Planet distance to black hole
+Add a HUD with info. Have displays for the planets when you look at them with stuff like:
+- [x] Distance away
+- [x] Planet distance to black hole
 - [ ] Types of animals on it
-- [ ] If its been rescued
-- [ ] How far away you are from being able to land on it
+- [x] If its been rescued
+- [x] How far away you are from being able to land on it
 
 The HUD can also have stuff like:
 - [ ] Speed display
@@ -30,8 +30,6 @@ The HUD can also have stuff like:
 - [ ] Can also have alarms blaring when you get too close to the black hole
 - [ ] Rework the side planet display into this
 - [ ] And the arrow + tick into this.
-
- 
 
 - [ ] When you are getting closer and closer to the black hole it should feel like it. Should have the effects and gravity get stronger and warnings and readouts going crazy trying to tell you to get the hell away.
 
@@ -51,14 +49,12 @@ Some ideas for new features
 
 OTHER:
 
-- [ ] For the menus we should look into a more modern menu with just text rather than big buttons. He used Alien Isolation as an example
-- [ ] We can also look on the unity store for free UIs.
-- [ ] Another option is craftpix.net GUIs. Even the paid ones he is pretty sure we can get them for free through the polytech and if we want one to ask him.
+- [x] For the menus we should look into a more modern menu with just text rather than big buttons. He used Alien Isolation as an example. We can also look on the unity store for free UIs. Another option is craftpix.net GUIs. Even the paid ones he is pretty sure we can get them for free through the polytech and if we want one to ask him.
 - [ ] We should look into using Quixel Megascans free textures for the planet textures. Will look vey high quality and nice.
 
 
 TESTING:
 
-- [ ] Look up unity testing
-- [ ] Look up automating builds in unity
+- [ ] Set up unity testing
+- [x] Set up automating builds in unity
 These will be for the people doing CI pipeline and the game tests
