@@ -1,6 +1,5 @@
 I have started working on a CI action that automatically handles the release of our game when a branch is pushed into main.
 I have been working in a fork of the project repo - https://github.com/ChaseBENNC9/Space-Rescue 
-- [x] Check that Everything is functioning in the build
 ### Research
 - https://docs.github.com/en/actions/using-workflows/workflow-commands-for-github-actions 
 - https://github.blog/changelog/2022-10-11-github-actions-deprecating-save-state-and-set-output-commands/
