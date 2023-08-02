@@ -26,7 +26,7 @@
 
 #### Sprint 8
 
-* Planning (TBD)
+* [Planning](https://github.com/BIT-Studio-3/Space-Rescue/wiki/Sprint-8-Planning)
 * Retrospective (TBD)
 
 ## Templates and Guidelines
