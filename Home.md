@@ -10,7 +10,7 @@
 ## Sprint Information
 
 ### Semester 1
-* [Sprint 1](https://github.com/BIT-Studio-3/tide-weather-23-1-game-team/wiki/Sprint-1-Retrospective)
+* [Sprint 1](Sprint-1-Retrospective)
 * [Sprint 2](https://github.com/BIT-Studio-3/tide-weather-23-1-game-team/wiki/Sprint-2-Retrospective)
 * [Sprint 3](https://github.com/BIT-Studio-3/tide-weather-23-1-game-team/wiki/Sprint-3-Retrospective)
 * [Sprint 4](https://github.com/BIT-Studio-3/tide-weather-23-1-game-team/wiki/Sprint-4-retrospective)
