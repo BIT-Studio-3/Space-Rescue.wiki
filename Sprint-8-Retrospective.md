@@ -1,0 +1,5 @@
+Sprint 8 had a good amount of content and changes in it so the end result was good but the sprint itself was rockier than we would have liked.
+
+We have gotten out of the habit of doing stand-up meetings every single day and so our communication hasn't been as good as it could have been. This led to one of the team members misunderstanding one of the issues assigned to them and having a sprint of work wasted. We will get better at this and will be doing a stand up meeting every single day from now on. We will also strive to keep each other in the loop and ask for regular feedback on our projects.
+
+We also once again had branches that needed to be merged on the last day and spent most of the two-hour class on the final Tuesday of the sprint solving merge issues rather than testing, last minute error finding, polishing, and sprint documentation. We have once again all promised to have things finished and merged ahead of time.
