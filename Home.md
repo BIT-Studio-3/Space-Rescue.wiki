@@ -2,34 +2,39 @@
 
 ## Product Info
 
-* [Initial Product Guidelines](https://github.com/BIT-Studio-3/tide-weather-23-1-game-team/wiki/Initial-Product-Guideline)
-* [Unit Testing Information](https://github.com/BIT-Studio-3/Space-Rescue/wiki/Unit-Testing-%E2%80%90-Unity-Framework)
-* [CI Notes](https://github.com/BIT-Studio-3/Space-Rescue/wiki/CI-Notes)
-* [Review Meeting with Product Owner](https://github.com/BIT-Studio-3/Space-Rescue/wiki/Review-Meeting-with-Product-Owner)
+* [Initial Product Guidelines](Initial-Product-Guideline)
+* [Unit Testing Information](Unit-Testing-Unity-Framework)
+* [CI Notes](CI-Notes)
+* [Review Meeting with Product Owner](Review-Meeting-with-Product-Owner)
 
 ## Sprint Information
 
 ### Semester 1
 * [Sprint 1](Sprint-1-Retrospective)
-* [Sprint 2](https://github.com/BIT-Studio-3/tide-weather-23-1-game-team/wiki/Sprint-2-Retrospective)
-* [Sprint 3](https://github.com/BIT-Studio-3/tide-weather-23-1-game-team/wiki/Sprint-3-Retrospective)
-* [Sprint 4](https://github.com/BIT-Studio-3/tide-weather-23-1-game-team/wiki/Sprint-4-retrospective)
-* [Sprint 5](https://github.com/BIT-Studio-3/tide-weather-23-1-game-team/wiki/Sprint-5-Retrospective)
-* [Sprint 6](https://github.com/BIT-Studio-3/tide-weather-23-1-game-team/wiki/Sprint-6-Retrospective)
+* [Sprint 2](Sprint-2-Retrospective)
+* [Sprint 3](Sprint-3-Retrospective)
+* [Sprint 4](Sprint-4-retrospective)
+* [Sprint 5](Sprint-5-Retrospective)
+* [Sprint 6](Sprint-6-Retrospective)
 
 ### Semester 2
 
 #### Sprint 7
 
-* [Planning](https://github.com/BIT-Studio-3/Space-Rescue/wiki/Sprint-7-Planning)
-* [Retrospective](https://github.com/BIT-Studio-3/Space-Rescue/wiki/Sprint-7-Retrospective)
+* [Planning](Sprint-7-Planning)
+* [Retrospective](Sprint-7-Retrospective)
 
 #### Sprint 8
 
-* [Planning](https://github.com/BIT-Studio-3/Space-Rescue/wiki/Sprint-8-Planning)
-* Retrospective (TBD)
+* [Planning](Sprint-8-Planning)
+* [Retrospective](Sprint-8-Retrospective)
+
+#### Sprint 9
+
+* [Planning](Sprint-9-Planning)
+* [Retrospective](Sprint-9-Retrospective)
 
 ## Templates and Guidelines
 
-* [Code Review Format](https://github.com/BIT-Studio-3/tide-weather-23-1-game-team/wiki/Code-Review-Format)
-* [Patch Notes Template](https://github.com/BIT-Studio-3/tide-weather-23-1-game-team/wiki/Patch-notes-template)
+* [Code Review Format](Code-Review-Format)
+* [Patch Notes Template](Patch-notes-template)
