@@ -23,13 +23,13 @@ Add a HUD with info. Have displays for the planets when you look at them with st
 - [x] How far away you are from being able to land on it
 
 The HUD can also have stuff like:
-- [ ] Speed display
-- [ ] Directional gimble
-- [ ] More natural looking pause menu
-- [ ] How far away from the black hole you are
-- [ ] Can also have alarms blaring when you get too close to the black hole
+- [x] Speed display
+- [x] Directional gimble
+- [x] More natural looking pause menu
+- [x] How far away from the black hole you are
+- [x] Can also have alarms blaring when you get too close to the black hole
 - [ ] Rework the side planet display into this
-- [ ] And the arrow + tick into this.
+- [x] And the arrow + tick into this.
 
 - [ ] When you are getting closer and closer to the black hole it should feel like it. Should have the effects and gravity get stronger and warnings and readouts going crazy trying to tell you to get the hell away.
 
