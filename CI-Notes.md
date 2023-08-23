@@ -75,4 +75,5 @@ The GitHub token can be given write and read permissions to allow most actions t
 2) find a script and add some whitespace to it (extra space or tabs) you could also test this with multiple files
 3) commit the changes include your name in the commit so you can find it later
 4) the workflow should activate in the actions tab
-5) one the workflow is completed check the PR and if it fixed anything there should be a commit underneath your one
+5) one the workflow is completed check the PR and if it fixed anything there should be a commit underneath your one 
+6) Workflow file can be found on megalinter branch > .github > workflows > validation.yml
