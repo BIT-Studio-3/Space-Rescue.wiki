@@ -69,3 +69,10 @@ The GitHub token can be given write and read permissions to allow most actions t
 6) Once the job is finished, Check the Releases, a new release should have been created with your provided body and a build of the game.  
 - **NOTE: The Build Job may take roughly 4.5 minutes You don't need the tab open for this to continue**
 
+#Code Validation workflow
+## Instructions
+1) open the megalinter branch
+2) find a script and add some whitespace to it (extra space or tabs) you could also test this with multiple files
+3) commit the changes include your name in the commit so you can find it later
+4) the workflow should activate in the actions tab
+5) one the workflow is completed check the PR and if it fixed anything there should be a commit underneath your one
