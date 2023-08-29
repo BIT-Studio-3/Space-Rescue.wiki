@@ -8,9 +8,9 @@ GAMEPLAY:
 
 - [x] Boosters should be faster
 - [ ] There should be time pressure while in the planet. Either from seeing the black hole expanding towards the planet or through whatever the on planet activity is
-- [ ] Need to change the whole planet experience. Possibly ditch the minigame.
-- [ ] It should feel more arcade-y.
-- [ ] His idea is to have the planet be a sort of maze with obstacles that can hinder or kill you, enemies wandering around, and having to collect the animals to bring them back to the ship.
+- [x] Need to change the whole planet experience. Possibly ditch the minigame.
+- [x] It should feel more arcade-y.
+- [x] His idea is to have the planet be a sort of maze with obstacles that can hinder or kill you, enemies wandering around, and having to collect the animals to bring them back to the ship.
 - [ ] Possibly include some sort of platforming section but this could be too much or too difficult to implement?
 
 DISPLAY:
@@ -28,10 +28,10 @@ The HUD can also have stuff like:
 - [x] More natural looking pause menu
 - [x] How far away from the black hole you are
 - [x] Can also have alarms blaring when you get too close to the black hole
-- [ ] Rework the side planet display into this
+- [x] Rework the side planet display into this
 - [x] And the arrow + tick into this.
 
-- [ ] When you are getting closer and closer to the black hole it should feel like it. Should have the effects and gravity get stronger and warnings and readouts going crazy trying to tell you to get the hell away.
+- [x] When you are getting closer and closer to the black hole it should feel like it. Should have the effects and gravity get stronger and warnings and readouts going crazy trying to tell you to get the hell away.
 
  
 
@@ -45,16 +45,16 @@ Some ideas for new features
 - [ ] Collect records (log entries?) when rescuing unique animals with fun facts and info about them. This gives you a reason to want to try to save all the different animals. 
 - [ ] This can also carry over playthroughs and have info about how many of each species you have saved. This can be someone's side project, adding new animals and creating new bios and info.
 - [ ] Planets can tell you what animals they have on the HUD so you can choose to go to a planet that has an animal you haven't found yet.
-- [ ] Planets can have multi animal species, either RNG what they have or specific planets have specific animals.
+- [x] Planets can have multi animal species, either RNG what they have or specific planets have specific animals.
 
 OTHER:
 
 - [x] For the menus we should look into a more modern menu with just text rather than big buttons. He used Alien Isolation as an example. We can also look on the unity store for free UIs. Another option is craftpix.net GUIs. Even the paid ones he is pretty sure we can get them for free through the polytech and if we want one to ask him.
-- [ ] We should look into using Quixel Megascans free textures for the planet textures. Will look vey high quality and nice.
+- [x] We should look into using Quixel Megascans free textures for the planet textures. Will look vey high quality and nice.
 
 
 TESTING:
 
-- [ ] Set up unity testing
+- [x] Set up unity testing
 - [x] Set up automating builds in unity
 These will be for the people doing CI pipeline and the game tests
