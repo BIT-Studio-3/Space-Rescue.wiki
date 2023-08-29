@@ -32,6 +32,11 @@
 #### Sprint 9
 
 * [Planning](Sprint-9-Planning)
+* [Retrospective](Sprint-9-Retrospective)
+
+#### Sprint 10
+
+* Planning
 * Retrospective
 
 ## Templates and Guidelines
