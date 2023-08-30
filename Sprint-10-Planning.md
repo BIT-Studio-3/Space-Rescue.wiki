@@ -33,8 +33,6 @@ Better feeling gravity
 
 Better UI panel when looking at planet
 
-BH Growth, Faster but consistent
-
 ## Velocity
 
 - Bugs: 9
