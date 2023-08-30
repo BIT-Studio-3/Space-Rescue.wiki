@@ -1,72 +1,68 @@
 ## Discussion
 
-## Issues:
-| Description                                                           | Story Points|
-|-----------------------------------------------------------------------|--------|
-|  licence                                                           |  1 SP   |
-| Boost and planet speed | 2 SP |
-
-Planet state info
-Mouse rotation on planet
-Boost and planet speed
-on planet UI
-
+## Issues
+| Description                   | Story Points | Issue link           |
+|-------------------------------|--------------|----------------------|
+| Code License                  | 1 SP         | [166](../issues/166) |
+| Boost and planet speed        | 2 SP         | [165](../issues/165) |
+| Planet state info             | 4 SP         | [168](../issues/168) |
+| Mouse rotation on planet      | 1 SP         | [164](../issues/164) |
+| Planet Score Visuals          | 2 SP         | [148](../issues/148) |
+| Species Collected on Planet   | 2 SP         | [170](../issues/165) |
 
 
-end game exclamation point
-text hover
+## Bugs
+| Description                   | Story Points | Issue link           |
+|-------------------------------|--------------|----------------------|
+| Small lag spike on opening game | 1 SP | [131](..issues/131) |
+| Planets just behind player jitter slightly when boosting | 1 SP    |
+| Planet jittering when boosting  | 1 SP | [132](..issues/132) |
+| Wrong textures on planet | 1 SP | [107](../issues/106)
+| Animals can phase through the planet | 1 SP | [](../issues/) |
+| Trees can hover slightly above the planet | 1 SP | [163](../issues/163) |
+| End game exclamation point is cut off | 1 SP | [](../issues/) |
+| Text hover on menus off center | 1 SP | [](../issues/) |
+| Immediate death on planet | 1 SP | [162](../issues/162) |
 
-Immediate planet death
-
-Time pressure on planet
 
 Better hostile attacking
-
-gravity?
-
-Better planet scanner
-
-BH Growth
-
+Better feeling gravity
+Better UI panel when looking at planet
+BH Growth, Faster but consistent
 Reworking the lighting
-
-
-
-## Bugs:
-| Bug Description                                                      | Story Points |
-|----------------------------------------------------------------------|--------|
-| Small lag spike on first time looking at a planet                    | 1sp    |
-| Planets just behind player jitter slightly when boosting             | 1sp    |
-| Planets orbit can make it pass through the player                    | 1sp    |
-| On planet gameplay has incorrect textures compared to the planet you land on in space | 1sp    |
-| Animals can rarely phase through the planet                          | 1sp    |
-| Trees can rarely hover slightly above the planet                     | 1sp    |
-
-**Velocity - **
-
-**Previous sprint velocity - **
-## Assignments
-
-licence - Palin
-Planet state info - Palin
-Mouse rotation on planet - Yousef
-Boost and planet speed - Chase
-on planet UI - Erika
-
-#### Chase
-
-
-#### Erika
-
-
-#### Yousef
-
-
-#### Palin
-
 
 ## Velocity
 
-**SPRINT VELOCITY:** 20
+- Bugs: 9
+- Features: 12
+- Total: 21
 
-**PREVIOUS SPRINT VELOCITY:** 16
+**Previous sprint velocity - 24**
+
+This is slightly less however we didn't end up getting all the bug fixes done last sprint, so we are scaling it back slightly to finish everything.
+## Assignments
+
+#### Chase
+Boost and planet speed
+
+#### Erika
+Planet Score Visuals
+Species Collected on Planet
+
+#### Yousef
+Mouse rotation on planet
+
+#### Palin
+Code License
+Planet state info
+
+#### Bugs
+Small lag spike on opening game
+Planets just behind player jitter slightly when boosting
+Planet jittering when boosting
+Wrong textures on planet
+Animals can phase through the planet
+Trees can hover slightly above the planet
+End game exclamation point is cut off
+Text hover on menus off center
+Immediate death on planet
