@@ -35,8 +35,6 @@ Better UI panel when looking at planet
 
 BH Growth, Faster but consistent
 
-Reworking the lighting
-
 ## Velocity
 
 - Bugs: 9
