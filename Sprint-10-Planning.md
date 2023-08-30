@@ -1,31 +1,39 @@
 ## Discussion
 
 ## Issues:
-| Description                                                           | Labels |
+| Description                                                           | Story Points|
 |-----------------------------------------------------------------------|--------|
-|                                                             |     |
+|  licence                                                           |  1 SP   |
+| Boost and planet speed | 2 SP |
 
-licence - Palin
-Planet state info - Palin
-Mouse rotation on planet - Yousef
-Boost and planet speed - Chase
-on planet UI - Erika
+Planet state info
+Mouse rotation on planet
+Boost and planet speed
+on planet UI
 
 
 
-end game exclimation point
+end game exclamation point
 text hover
 
+Immediate planet death
+
 Time pressure on planet
+
 Better hostile attacking
+
 gravity?
+
 Better planet scanner
+
 BH Growth
+
 Reworking the lighting
 
 
+
 ## Bugs:
-| Bug Description                                                      | Labels |
+| Bug Description                                                      | Story Points |
 |----------------------------------------------------------------------|--------|
 | Small lag spike on first time looking at a planet                    | 1sp    |
 | Planets just behind player jitter slightly when boosting             | 1sp    |
@@ -38,6 +46,12 @@ Reworking the lighting
 
 **Previous sprint velocity - **
 ## Assignments
+
+licence - Palin
+Planet state info - Palin
+Mouse rotation on planet - Yousef
+Boost and planet speed - Chase
+on planet UI - Erika
 
 #### Chase
 
