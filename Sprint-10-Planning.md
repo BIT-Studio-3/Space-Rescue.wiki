@@ -14,22 +14,16 @@ We had a discussion and playthrough of the game with the product owner after the
 
 
 ## Bugs
-| Description                              | Story Points | Issue link           |
-|------------------------------------------|--------------|---------------------|
-| Small lag spike on opening game          | 1 SP         | [131](..issues/131) |
-| Planet jittering when boosting           | 1 SP         | [132](..issues/132) |
-| Wrong textures on planet                 | 1 SP         | [107](../issues/106)|
-| Trees can hover slightly above the planet| 1 SP         | [163](../issues/163)|
-| Immediate death on planet                | 1 SP         | [162](../issues/162)|
-| Animals can phase through the planet     | 1 SP         | [171](../issues/171)|
-| End game exclamation point is cut off    | 1 SP         | [172](../issues/172)|
-| Text hover on menus off center           | 1 SP         | [175](../issues/173)|
-
-
-
-Better hostile attacking
-
-
+| Description                        | Story Points | Issue link          |
+|------------------------------------|--------------|---------------------|
+| Small lag spike on opening game    | 1 SP         | [131](../issues/131)|
+| Planet jittering when boosting     | 1 SP         | [132](../issues/132)|
+| Wrong textures on planet           | 1 SP         | [107](../issues/106)|
+| Trees hovering above the planet    | 1 SP         | [163](../issues/163)|
+| Immediate death on planet          | 1 SP         | [162](../issues/162)|
+| Animals phase through the planet   | 1 SP         | [171](../issues/171)|
+| End game exclamation point cut off | 1 SP         | [172](../issues/172)|
+| Text hover on menus off center     | 1 SP         | [175](../issues/173)|
 
 ## Velocity
 
@@ -44,26 +38,26 @@ This is slightly less than last sprint however we didn't end up getting all the 
 ## Assignments
 
 #### Chase
-Boost and planet speed
+- Boost and planet speed
 
 #### Erika
-Planet Score Visuals
-Species Collected on Planet
+- Planet Score Visuals
+- Species Collected on Planet
 
 #### Yousef
-Mouse rotation on planet
+- Mouse rotation on planet
 
 #### Palin
-Code License
-Planet state info
+- Code License
+- Planet state info
 
 #### Bugs
-Small lag spike on opening game
-Planets just behind player jitter slightly when boosting
-Planet jittering when boosting
-Wrong textures on planet
-Animals can phase through the planet
-Trees can hover slightly above the planet
-End game exclamation point is cut off
-Text hover on menus off center
-Immediate death on planet
+- Small lag spike on opening game
+- Planets just behind player jitter slightly when boosting
+- Planet jittering when boosting
+- Wrong textures on planet
+- Animals can phase through the planet
+- Trees can hover slightly above the planet
+- End game exclamation point is cut off
+- Text hover on menus off center
+- Immediate death on planet
