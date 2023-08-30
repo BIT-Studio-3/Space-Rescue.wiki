@@ -48,3 +48,4 @@
 
 * [Code Review Format](Code-Review-Format)
 * [Patch Notes Template](Patch-notes-template)
+* [Sprint Planning Template](Sprint-plan-template)
