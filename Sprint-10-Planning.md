@@ -21,7 +21,7 @@ We had a discussion and playthrough of the game with the product owner after the
 | Wrong textures on planet                 | 1 SP         | [107](../issues/106)|
 | Trees can hover slightly above the planet| 1 SP         | [163](../issues/163)|
 | Immediate death on planet                | 1 SP         | [162](../issues/162)|
-| Animals can phase through the planet     | 1 SP         | [](../issues/)     |
+| Animals can phase through the planet     | 1 SP         | [171](../issues/)     |
 | End game exclamation point is cut off    | 1 SP         | [](../issues/)     |
 | Text hover on menus off center           | 1 SP         | [](../issues/)     |
 
