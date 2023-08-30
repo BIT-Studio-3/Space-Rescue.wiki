@@ -45,7 +45,8 @@ Reworking the lighting
 
 **Previous sprint velocity - 24**
 
-This is slightly less however we didn't end up getting all the bug fixes done last sprint, so we are scaling it back slightly to finish everything.
+This is slightly less than last sprint however we didn't end up getting all the bug fixes done, so we are scaling it back slightly to finish everything.
+
 ## Assignments
 
 #### Chase
