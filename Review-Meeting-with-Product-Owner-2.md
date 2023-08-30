@@ -1,7 +1,7 @@
 # Issues from Review Meeting 2
 
 ## In Space
-- [ ] Boost needs to be faster or the planets need to orbit slower
+- [x] Boost needs to be faster or the planets need to orbit slower
 - [ ] Boost runs out too fast and you can't get to the planet
 - [ ] Gravity should feel stronger and more threatening
 - [ ] More info on the space planet info panel. Info about what animals are on the planet.
