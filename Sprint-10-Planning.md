@@ -29,7 +29,6 @@ We had a discussion and playthrough of the game with the product owner after the
 
 Better hostile attacking
 
-Better feeling gravity
 
 
 ## Velocity
