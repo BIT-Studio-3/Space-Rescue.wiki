@@ -26,9 +26,13 @@
 
 
 Better hostile attacking
+
 Better feeling gravity
+
 Better UI panel when looking at planet
+
 BH Growth, Faster but consistent
+
 Reworking the lighting
 
 ## Velocity
