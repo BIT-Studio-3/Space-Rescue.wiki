@@ -18,11 +18,11 @@
 | Planets just behind player jitter slightly when boosting | 1 SP    |
 | Planet jittering when boosting  | 1 SP | [132](..issues/132) |
 | Wrong textures on planet | 1 SP | [107](../issues/106)
-| Animals can phase through the planet | 1 SP | [](../issues/) |
 | Trees can hover slightly above the planet | 1 SP | [163](../issues/163) |
+| Immediate death on planet | 1 SP | [162](../issues/162) |
+| Animals can phase through the planet | 1 SP | [](../issues/) |
 | End game exclamation point is cut off | 1 SP | [](../issues/) |
 | Text hover on menus off center | 1 SP | [](../issues/) |
-| Immediate death on planet | 1 SP | [162](../issues/162) |
 
 
 Better hostile attacking
