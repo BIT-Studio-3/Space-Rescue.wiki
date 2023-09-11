@@ -1,6 +1,6 @@
 ## Discussion
 
-We had a discussion and playthrough of the game with the product owner after the last sprint ([link](/Review-Meeting-with-Product-Owner-2)) where he gave us a new set of issues to tackle and feedback to consider. We picked out the most pressing ones and will be working on them this sprint. We also carried forward our list of bugs.
+We had a discussion and playthrough of the game with the product owner after the last sprint ([link](https://github.com/BIT-Studio-3/Space-Rescue/wiki/Review-Meeting-with-Product-Owner-2)) where he gave us a new set of issues to tackle and feedback to consider. We picked out the most pressing ones and will be working on them this sprint. We also carried forward our list of bugs.
 
 ## Issues
 | Description                   | Story Points | Issue link           |
@@ -18,7 +18,7 @@ We had a discussion and playthrough of the game with the product owner after the
 |------------------------------------|--------------|---------------------|
 | Small lag spike on opening game    | 1 SP         | [131](../issues/131)|
 | Planet jittering when boosting     | 1 SP         | [132](../issues/132)|
-| Wrong textures on planet           | 1 SP         | [107](../issues/106)|
+| Wrong textures on planet           | 1 SP         | [107](../issues/107)|
 | Trees hovering above the planet    | 1 SP         | [163](../issues/163)|
 | Immediate death on planet          | 1 SP         | [162](../issues/162)|
 | Animals phase through the planet   | 1 SP         | [171](../issues/171)|
