@@ -1,0 +1,2 @@
+Our final day of the sprint had no major merging issues. We had plenty of time to review the staging branch.
+The coding phase of our work ran on long again and we need to be getting stuff ready for review a lot earlier in the week. Overall happy with the sprint but we need to be careful that we don't slack off in studio towards the end of the semester as our other projects ramp up.
