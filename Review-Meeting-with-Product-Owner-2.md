@@ -2,7 +2,7 @@
 
 ## In Space
 - [x] Boost needs to be faster or the planets need to orbit slower
-- [ ] Boost runs out too fast and you can't get to the planet
+- [x] Boost runs out too fast and you can't get to the planet
 - [ ] Gravity should feel stronger and more threatening
 - [ ] More info on the space planet info panel. Info about what animals are on the planet.
 - [ ] Black hole growth should be faster early game and slower late game so it's a more consistent threat
@@ -15,7 +15,7 @@
 
 ## Both / Other
 - [ ] Rework lighting and make a consistent light source
-- [ ] Needs state saving for the planet so you can go back onto it
-- [ ] Remove the exclamation point from the end game screen as it is cut off
-- [ ] Center the hover box around the text on menus
-- [ ] Add a license
+- [x] Needs state saving for the planet so you can go back onto it
+- [x] Remove the exclamation point from the end game screen as it is cut off
+- [x] Center the hover box around the text on menus
+- [x] Add a license
