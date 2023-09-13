@@ -53,7 +53,6 @@ This is slightly less than last sprint however we didn't end up getting all the 
 
 #### Bugs
 - Small lag spike on opening game
-- Planets just behind player jitter slightly when boosting
 - Planet jittering when boosting
 - Wrong textures on planet
 - Animals can phase through the planet
