@@ -10,6 +10,7 @@ This sprint goes over the holidays and thus will last for 4 weeks instead of 2. 
 | On Planet Player Model          | 2 SP         | [108](../issues/108)   |
 | Music and Sound Effects         | 4 SP         | [111](../issues/111)   |
 | More info on planet info panel  | 2 SP         | [174](../issues/174)   |
+| Game icon                       | 1 SP         | [194](../issues/194)   |
 
 
 ## Bugs
@@ -27,8 +28,8 @@ This sprint goes over the holidays and thus will last for 4 weeks instead of 2. 
 
 **Current Sprint**
 - Bugs: 6
-- Features: 12
-- Total: 18
+- Features: 13
+- Total: 19
 
 **Previous sprint**
 
@@ -53,6 +54,7 @@ We once again didn't have time to fix all bugs in the sprint so we are scaling i
 #### Palin
 - Sound effects
 - Music
+- Game icon
 
 #### Bugs
 - Small lag spike on opening game
