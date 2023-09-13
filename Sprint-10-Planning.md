@@ -27,9 +27,9 @@ We had a discussion and playthrough of the game with the product owner after the
 
 ## Velocity
 
-- Bugs: 9
+- Bugs: 8
 - Features: 12
-- Total: 21
+- Total: 20
 
 **Previous sprint velocity - 24**
 
