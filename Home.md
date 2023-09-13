@@ -46,7 +46,7 @@
 
 #### Sprint 11
 
-* Planning
+* [Planning](Sprint-11-Retrospective)
 * Retrospective
 
 
