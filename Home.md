@@ -55,3 +55,4 @@
 * [Code Review Format](Code-Review-Format)
 * [Patch Notes Template](Patch-notes-template)
 * [Sprint Planning Template](Sprint-plan-template)
+* [Code Review Template](https://github.com/BIT-Studio-3/Space-Rescue/wiki/Code-Review-Template)
