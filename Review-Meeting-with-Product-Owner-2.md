@@ -9,8 +9,8 @@
 
 ## On planet
 - [ ] Needs info about what happens when the hostile animal hits you or the attacking should be reworked
-- [ ] Mouse rotation should work on the planet
-- [ ] There should be a way of seeing how many animal are left to rescue when you are on the planet
+- [x] Mouse rotation should work on the planet
+- [x] There should be a way of seeing how many animal are left to rescue when you are on the planet
 - [ ] Better UI for held and rescued animals on the planet
 
 ## Both / Other
