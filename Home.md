@@ -50,7 +50,7 @@
 * [Planning](Sprint-11-Planning)
 * [Retrospective](Sprint-11-Retrospective)
 
-#### Sprint 11
+#### Sprint 12
 
 * [Planning](Sprint-12-Planning)
 * Retrospective
