@@ -53,7 +53,7 @@
 #### Sprint 12
 
 * [Planning](Sprint-12-Planning)
-* Retrospective
+* [Retrospective](Sprint-12-Retrospective
 
 ## Templates and Guidelines
 
