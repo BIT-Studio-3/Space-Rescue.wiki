@@ -13,47 +13,107 @@
 * [Review Meeting 1 with Product Owner](Review-Meeting-with-Product-Owner)
 * [Review Meeting 2 with Product Owner](Review-Meeting-with-Product-Owner-2)
 
-## Sprint Information
+## Sprint Planning and Retrospectives
 
 ### Semester 1
-* [Sprint 1](Sprint-1-Retrospective)
-* [Sprint 2](Sprint-2-Retrospective)
-* [Sprint 3](Sprint-3-Retrospective)
-* [Sprint 4](Sprint-4-retrospective)
-* [Sprint 5](Sprint-5-Retrospective)
-* [Sprint 6](Sprint-6-Retrospective)
+Note: We didn't make sprint planning documents during Semester 1.
+
+<details closed>
+<summary> Sprint 1 </summary>
+
+* [Retrospective](Sprint-1-Retrospective)
+
+</details>
+
+<details closed>
+<summary> Sprint 2 </summary>
+
+* [Retrospective](Sprint-2-Retrospective)
+
+</details>
+
+<details closed>
+<summary> Sprint 3 </summary>
+
+* [Retrospective](Sprint-3-Retrospective)
+
+</details>
+
+<details closed>
+<summary> Sprint 4 </summary>
+
+* [Retrospective](Sprint-4-Retrospective)
+
+</details>
+
+<details closed>
+<summary> Sprint 5 </summary>
+
+* [Retrospective](Sprint-5-Retrospective)
+
+</details>
+
+<details closed>
+<summary> Sprint 6 </summary>
+
+* [Retrospective](Sprint-6-Retrospective)
+
+</details>
+
 
 ### Semester 2
 
-#### Sprint 7
+<details closed>
+<summary> Sprint 7 </summary>
 
 * [Planning](Sprint-7-Planning)
 * [Retrospective](Sprint-7-Retrospective)
 
-#### Sprint 8
+</details>
+
+<details closed>
+<summary> Sprint 8 </summary>
 
 * [Planning](Sprint-8-Planning)
 * [Retrospective](Sprint-8-Retrospective)
 
-#### Sprint 9
+</details>
+
+<details closed>
+<summary> Sprint 9 </summary>
 
 * [Planning](Sprint-9-Planning)
 * [Retrospective](Sprint-9-Retrospective)
 
-#### Sprint 10
+</details>
+
+
+<details closed>
+<summary> Sprint 10 </summary>
 
 * [Planning](Sprint-10-Planning)
 * [Retrospective](Sprint-10-Retrospective)
 
-#### Sprint 11
+</details>
+
+
+<details closed>
+<summary> Sprint 11 </summary>
 
 * [Planning](Sprint-11-Planning)
 * [Retrospective](Sprint-11-Retrospective)
 
-#### Sprint 12
+</details>
+
+
+<details closed>
+<summary> Sprint 12 </summary>
 
 * [Planning](Sprint-12-Planning)
 * [Retrospective](Sprint-12-Retrospective)
+
+</details>
+
 
 ## Templates and Guidelines
 
