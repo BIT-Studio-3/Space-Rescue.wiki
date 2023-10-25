@@ -68,12 +68,9 @@ The GitHub token can be given write and read permissions to allow most actions t
 5) Under Actions a new workflow should have started you can select it to see how long it has been operating and current info
 6) Once the job is finished, Check the Releases, a new release should have been created with your provided body and a build of the game.  
 - **NOTE: The Build Job may take roughly 4.5 minutes You don't need the tab open for this to continue**
-
+# Build and Release Workflow
+This workflow is run when the staging branch is merged into main. First It builds a copy of the game, then it uploads the files into a GitHub artifact which is a file that can be used between different jobs. The release job downloads the artifact and archives it into a .zip file. The .zip is renamed to match the latest version and a new release is created for the repo. This release will be given a new tag based on the title of the merged PR. and the body of this release will be given the body of the PR. The .zip is then uploaded, and the release is published.
 # Code Validation workflow
-## Instructions
-1) open the megalinter branch
-2) find a script and add some whitespace to it (extra space or tabs) you could also test this with multiple files
-3) commit the changes include your name in the commit so you can find it later
-4) the workflow should activate in the actions tab
-5) one the workflow is completed check the PR and if it fixed anything there should be a commit underneath your one 
-6) Workflow file can be found on megalinter branch > .github > workflows > validation.yml
+This workflow is run automatically every time a commit is pushed to a branch. It detects any extra whitespace in the .cs files and removes it and then commits and pushes the change.
+# Automated Tests
+The Automated Test workflow is run when a branch is merged into staging, it runs through all the edit mode tests and ensures they all pass. A play mode option is also run but due to limitations there is not currently any play mode tests, so it just passes it as 0/0.  
